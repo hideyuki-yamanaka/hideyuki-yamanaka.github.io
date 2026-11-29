@@ -11111,6 +11111,20 @@
     "firstSeen": "2026-11-16T07:11:14.790Z"
   },
   {
+    "id": "ce4a047af3df",
+    "title": "Annnimate",
+    "url": "https://annnimate.com/",
+    "thumbnailUrl": "https://muuuuu.org/wp-content/uploads/2026/11/annnimate_1128-768x576.jpg",
+    "source": "muuuuu",
+    "category": [
+      "technology"
+    ],
+    "taste": [],
+    "date": "2026-11",
+    "starred": false,
+    "firstSeen": "2026-11-29T20:04:17.527Z"
+  },
+  {
     "id": "ebad4effab24",
     "title": "三幸学園 採用サイト",
     "url": "https://www.sanko-group.info/",
@@ -42076,33 +42090,74 @@
     "firstSeen": "2026-11-20T05:50:55.674Z"
   },
   {
-    "id": "9a7963984494",
-    "title": "TaxHavenList",
-    "url": "https://taxhavenlist.com/",
-    "thumbnailUrl": "https://api.s5-style.com/media/post-images/5hdjf3oka4tq-1400x1050.webp",
+    "id": "3d35abe4d642",
+    "title": "SUCI Porcelain",
+    "url": "https://suciporcelain.com/",
+    "thumbnailUrl": "https://api.s5-style.com/media/post-images/4yuck1z8g3pw-2800x2100.webp",
     "source": "s5style",
     "category": [
-      "Webアプリ･SaaS･サービスサイト",
-      "IT･コンピューター･テクノロジー"
+      "プロダクトサイト",
+      "ECサイト",
+      "インテリア･家具･雑貨"
     ],
-    "taste": [],
+    "taste": [
+      "イラスト",
+      "UI フラット"
+    ],
     "date": "2026-11",
     "starred": false,
-    "firstSeen": "2026-11-29T05:41:29.927Z"
+    "firstSeen": "2026-11-29T20:04:17.527Z"
   },
   {
-    "id": "e3d4ac1533e5",
-    "title": "Songluna AI — AI Song Maker",
-    "url": "https://songluna.com/about",
-    "thumbnailUrl": "https://api.s5-style.com/media/post-images/rn3pw6scudty-2800x2100.webp",
+    "id": "e1e437330009",
+    "title": "月岡温泉 いま井 - 五感を満たす、静寂の宿へ。",
+    "url": "https://imai-tsukioka.com/",
+    "thumbnailUrl": "https://api.s5-style.com/media/post-images/q2hxlazu47g6-2800x2100.webp",
     "source": "s5style",
     "category": [
-      "Webアプリ･SaaS･サービスサイト"
+      "BtoCコーポレートサイト",
+      "ホテル･旅館"
+    ],
+    "taste": [
+      "和風",
+      "写真･フォトディレクション"
+    ],
+    "date": "2026-11",
+    "starred": false,
+    "firstSeen": "2026-11-29T20:04:17.527Z"
+  },
+  {
+    "id": "d8e3764e7d76",
+    "title": "BLUEGOATS 特設サイト",
+    "url": "https://aohitsuji-fan.org/",
+    "thumbnailUrl": "https://api.s5-style.com/media/post-images/62iperg3wdmu-2800x2100.webp",
+    "source": "s5style",
+    "category": [
+      "特設サイト"
+    ],
+    "taste": [
+      "タイポグラフィー･文字",
+      "動画･映像",
+      "パララックス",
+      "モチーフ 斜め"
+    ],
+    "date": "2026-11",
+    "starred": false,
+    "firstSeen": "2026-11-29T20:04:17.527Z"
+  },
+  {
+    "id": "5d56a6cd2ed5",
+    "title": "Capsulepoint Independent Developer",
+    "url": "https://capsule-point.com/",
+    "thumbnailUrl": "https://api.s5-style.com/media/post-images/2celm4okjw0x-2800x2100.webp",
+    "source": "s5style",
+    "category": [
+      "ポートフォリオ･アーティストサイト"
     ],
     "taste": [],
     "date": "2026-11",
     "starred": false,
-    "firstSeen": "2026-11-28T19:41:37.738Z"
+    "firstSeen": "2026-11-29T20:04:17.527Z"
   },
   {
     "id": "710323cf1391",
