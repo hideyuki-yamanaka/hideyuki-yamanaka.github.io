@@ -13393,6 +13393,34 @@
     "firstSeen": "2026-11-30T06:13:42.099Z"
   },
   {
+    "id": "e6371308b1d0",
+    "title": "MIO DAIKANYAMA",
+    "url": "https://miodaikanyama.com/",
+    "thumbnailUrl": "https://muuuuu.org/wp-content/uploads/2026/12/mio_1201-768x576.jpg",
+    "source": "muuuuu",
+    "category": [
+      "beauty"
+    ],
+    "taste": [],
+    "date": "2026-12",
+    "starred": false,
+    "firstSeen": "2026-11-26T21:04:19.647Z"
+  },
+  {
+    "id": "e0a6ef945e9f",
+    "title": "FDD by Logram",
+    "url": "https://logram.co.jp/",
+    "thumbnailUrl": "https://muuuuu.org/wp-content/uploads/2026/11/fdd_1130-768x576-1.jpg",
+    "source": "muuuuu",
+    "category": [
+      "black"
+    ],
+    "taste": [],
+    "date": "2026-11",
+    "starred": false,
+    "firstSeen": "2026-12-02T10:13:33.600Z"
+  },
+  {
     "id": "516b61ef2d8f",
     "title": "経営のための創造社",
     "url": "https://keisosha.co.jp/",
@@ -13737,20 +13765,6 @@
     "lastCheckedAt": "2026-11-02T08:53:07.386Z"
   },
   {
-    "id": "3192dff611f5",
-    "title": "Bulletproof",
-    "url": "https://www.wearebulletproof.com/",
-    "thumbnailUrl": "https://muuuuu.org/wp-content/uploads/2026/10/26-768x576.png",
-    "source": "muuuuu",
-    "category": [
-      "white"
-    ],
-    "taste": [],
-    "date": "2026-10",
-    "starred": false,
-    "firstSeen": "2026-11-16T07:11:14.790Z"
-  },
-  {
     "id": "49f1d09df703",
     "title": "Neutomni",
     "url": "https://neutomni.com/",
@@ -13758,6 +13772,20 @@
     "source": "muuuuu",
     "category": [
       "topjs"
+    ],
+    "taste": [],
+    "date": "2026-10",
+    "starred": false,
+    "firstSeen": "2026-11-16T07:11:14.790Z"
+  },
+  {
+    "id": "3192dff611f5",
+    "title": "Bulletproof",
+    "url": "https://www.wearebulletproof.com/",
+    "thumbnailUrl": "https://muuuuu.org/wp-content/uploads/2026/10/26-768x576.png",
+    "source": "muuuuu",
+    "category": [
+      "white"
     ],
     "taste": [],
     "date": "2026-10",
@@ -14281,36 +14309,46 @@
     "lastCheckedAt": "2026-11-02T08:53:03.094Z"
   },
   {
-    "id": "b4039dd273c0",
-    "title": "株式会社トンマナ",
-    "url": "https://tonmana.co.jp/",
-    "thumbnailUrl": "https://muuuuu.org/wp-content/uploads/2026/08/3027-768x576.png",
-    "source": "muuuuu",
+    "id": "85de6c8efc1b",
+    "title": "イラストレーターユニットURAMABUTA(ウラマブタ)",
+    "url": "https://uramabuta.com/",
+    "thumbnailUrl": "https://webdesignclip.com/wp-content/uploads/jp20261202_02-496x328.jpg",
+    "source": "webdesignclip",
     "category": [
-      "colorful"
+      "写真・イラスト"
     ],
     "taste": [],
-    "date": "2026-08",
+    "date": "2026-12",
     "starred": false,
-    "firstSeen": "2026-07-15T14:12:09.275Z",
-    "isDead": false,
-    "lastCheckedAt": "2026-11-02T08:53:03.802Z"
+    "firstSeen": "2026-11-24T22:03:43.939Z"
   },
   {
-    "id": "694c942c34ad",
-    "title": "PX PUSH",
-    "url": "https://pxpush.com/",
-    "thumbnailUrl": "https://muuuuu.org/wp-content/uploads/2026/08/image-31-768x576.webp",
-    "source": "muuuuu",
+    "id": "24ce534b4b6e",
+    "title": "ARIMINO 80th Anniversary",
+    "url": "https://www.arimino.co.jp/special/80th/",
+    "thumbnailUrl": "https://webdesignclip.com/wp-content/uploads/jp20261202_01-498x328.jpg",
+    "source": "webdesignclip",
     "category": [
-      "black"
+      "美容・健康・化粧品"
     ],
     "taste": [],
-    "date": "2026-08",
+    "date": "2026-12",
     "starred": false,
-    "firstSeen": "2026-08-27T08:18:08.641Z",
-    "isDead": false,
-    "lastCheckedAt": "2026-11-02T08:53:02.816Z"
+    "firstSeen": "2026-12-02T10:13:33.600Z"
+  },
+  {
+    "id": "850760d68e88",
+    "title": "KINDAI GRAFFITI｜近畿大学",
+    "url": "https://kindai-graffiti.kindai.ac.jp/",
+    "thumbnailUrl": "https://webdesignclip.com/wp-content/uploads/jp20261201_01-498x328.jpg",
+    "source": "webdesignclip",
+    "category": [
+      "学校・教育"
+    ],
+    "taste": [],
+    "date": "2026-12",
+    "starred": false,
+    "firstSeen": "2026-11-16T07:11:14.790Z"
   },
   {
     "id": "7f1a8d58aa15",
@@ -18409,70 +18447,6 @@
     "lastCheckedAt": "2026-11-02T08:53:48.767Z"
   },
   {
-    "id": "aa8a94711c2c",
-    "title": "The SUKIMA project",
-    "url": "https://claygarden.jp/",
-    "thumbnailUrl": "https://webdesignclip.com/wp-content/uploads/jp20260218_02-498x328.jpg",
-    "source": "webdesignclip",
-    "category": [
-      "アート・デザイン・展覧会"
-    ],
-    "taste": [],
-    "date": "2026-02",
-    "starred": false,
-    "firstSeen": "2026-04-19T11:40:43.578Z",
-    "isDead": false,
-    "lastCheckedAt": "2026-11-02T08:53:47.571Z"
-  },
-  {
-    "id": "cb019e88024e",
-    "title": "CGWORLD Fashion Week デジタル×ファッション情報満載の1週間",
-    "url": "https://cgworld.jp/special/fashion-week/vol1/",
-    "thumbnailUrl": "https://webdesignclip.com/wp-content/uploads/jp20260218_01-498x328.jpg",
-    "source": "webdesignclip",
-    "category": [
-      "アート・デザイン・展覧会"
-    ],
-    "taste": [],
-    "date": "2026-02",
-    "starred": false,
-    "firstSeen": "2026-04-19T11:40:43.578Z",
-    "isDead": false,
-    "lastCheckedAt": "2026-11-02T08:53:48.201Z"
-  },
-  {
-    "id": "fba75bc74bd8",
-    "title": "VERYMAN ベリーマン株式会社",
-    "url": "https://veryman.jp/",
-    "thumbnailUrl": "https://webdesignclip.com/wp-content/uploads/jp20260217_02-498x328.jpg",
-    "source": "webdesignclip",
-    "category": [
-      "デザイン事務所・制作会社"
-    ],
-    "taste": [],
-    "date": "2026-02",
-    "starred": false,
-    "firstSeen": "2026-04-19T11:40:43.578Z",
-    "isDead": false,
-    "lastCheckedAt": "2026-11-02T08:53:50.863Z"
-  },
-  {
-    "id": "42ce09e4f73a",
-    "title": "MILEZ",
-    "url": "https://milez.jp/",
-    "thumbnailUrl": "https://webdesignclip.com/wp-content/uploads/jp20260217_01-498x328.jpg",
-    "source": "webdesignclip",
-    "category": [
-      "デザイン事務所・制作会社"
-    ],
-    "taste": [],
-    "date": "2026-02",
-    "starred": false,
-    "firstSeen": "2026-04-19T11:40:43.578Z",
-    "isDead": false,
-    "lastCheckedAt": "2026-11-02T08:53:48.412Z"
-  },
-  {
     "id": "f2c843e47819",
     "title": "U x Machina",
     "url": "https://uxmachina.co/en",
@@ -18953,6 +18927,22 @@
     "firstSeen": "2026-08-10T02:07:17.350Z",
     "isDead": false,
     "lastCheckedAt": "2026-11-02T08:53:55.755Z"
+  },
+  {
+    "id": "f27d6c87cda1",
+    "title": "PX PUSH",
+    "url": "https://pxpush.com/",
+    "thumbnailUrl": "https://world.webdesignclip.com/wp-content/uploads/wd20260826_01-498x328.jpg",
+    "source": "webdesignclip",
+    "category": [
+      "WEB・情報サービス"
+    ],
+    "taste": [],
+    "date": "2026-08",
+    "starred": false,
+    "firstSeen": "2026-08-27T08:18:08.641Z",
+    "isDead": false,
+    "lastCheckedAt": "2026-11-02T08:53:02.816Z"
   },
   {
     "id": "ce56f039f015",
@@ -24871,20 +24861,32 @@
     "firstSeen": "2026-11-16T07:11:14.790Z"
   },
   {
-    "id": "3a0a7b4743b8",
-    "title": "Bennett & Clive",
-    "url": "https://bennettandclive.com/",
-    "thumbnailUrl": "https://world.webdesignclip.com/wp-content/uploads/20240515_01-498x328.jpg",
+    "id": "91e544265f3e",
+    "title": "「赤ずきん、旅の途中で死体と出会う。」公式サイト",
+    "url": "https://akazukin-anime.com/",
+    "thumbnailUrl": "https://lp.webdesignclip.com/wp-content/uploads/lp20261202_01-500x817.jpg",
     "source": "webdesignclip",
     "category": [
-      "デザイン事務所・制作会社"
+      "エンタメ・出版"
     ],
     "taste": [],
-    "date": "2024-05",
+    "date": "2026-12",
     "starred": false,
-    "firstSeen": "2026-06-13T04:08:32.368Z",
-    "isDead": false,
-    "lastCheckedAt": "2026-11-02T08:55:02.068Z"
+    "firstSeen": "2026-12-02T10:13:33.600Z"
+  },
+  {
+    "id": "d1bfdf02ddf8",
+    "title": "capricorn 01 Zagato",
+    "url": "https://car.capricorngroup.net/",
+    "thumbnailUrl": "https://lp.webdesignclip.com/wp-content/uploads/lp20261201_01-500x817.jpg",
+    "source": "webdesignclip",
+    "category": [
+      "自動車・バイク・自転車"
+    ],
+    "taste": [],
+    "date": "2026-12",
+    "starred": false,
+    "firstSeen": "2026-12-02T10:13:33.600Z"
   },
   {
     "id": "2945f5d5bc50",
@@ -28135,38 +28137,6 @@
     "lastCheckedAt": "2026-11-02T08:55:36.823Z"
   },
   {
-    "id": "c984f2d2ce91",
-    "title": "可能性デベロッパー｜森トラスト株式会社",
-    "url": "https://www.mori-trust.co.jp/corporate/advertising/",
-    "thumbnailUrl": "https://lp.webdesignclip.com/wp-content/uploads/lp20260105_01-500x817.jpg",
-    "source": "webdesignclip",
-    "category": [
-      "建築・住宅・不動産"
-    ],
-    "taste": [],
-    "date": "2026-01",
-    "starred": false,
-    "firstSeen": "2026-04-19T11:40:43.578Z",
-    "isDead": false,
-    "lastCheckedAt": "2026-11-02T08:55:37.899Z"
-  },
-  {
-    "id": "737c190a3832",
-    "title": "幾田りら | Laugh",
-    "url": "https://lilasikuta.jp/laugh/",
-    "thumbnailUrl": "https://lp.webdesignclip.com/wp-content/uploads/20251226_01-500x817.jpg",
-    "source": "webdesignclip",
-    "category": [
-      "エンタメ・出版"
-    ],
-    "taste": [],
-    "date": "2025-12",
-    "starred": false,
-    "firstSeen": "2026-04-19T11:40:43.578Z",
-    "isDead": false,
-    "lastCheckedAt": "2026-11-02T08:55:38.351Z"
-  },
-  {
     "id": "8719a750f6fe",
     "title": "有限会社わらしべ",
     "url": "https://taiyaki-warashibe.com/",
@@ -31361,6 +31331,23 @@
     "lastCheckedAt": "2026-11-02T08:56:43.828Z"
   },
   {
+    "id": "e445e6e7b99b",
+    "title": "FOLTEK Creative Studio",
+    "url": "https://foltek.jp/",
+    "thumbnailUrl": "https://data.81-web.com/wp-content/uploads/2026/12/261202-1-640x480.jpg",
+    "source": "81web",
+    "category": [
+      "コーポレートサイト",
+      "企画",
+      "制作",
+      "開発"
+    ],
+    "taste": [],
+    "date": "2026-12",
+    "starred": false,
+    "firstSeen": "2026-11-21T18:50:20.022Z"
+  },
+  {
     "id": "9ef8e4e6eb4d",
     "title": "山九株式会社 採用サイト",
     "url": "https://www.sankyu.co.jp/recruit/",
@@ -32952,6 +32939,25 @@
     "firstSeen": "2026-11-20T05:50:55.674Z"
   },
   {
+    "id": "79b5717e92e5",
+    "title": "The SUKIMA project",
+    "url": "https://claygarden.jp/",
+    "thumbnailUrl": "https://data.81-web.com/wp-content/uploads/2026/03/260325-640x480.jpg",
+    "source": "81web",
+    "category": [
+      "ブランド",
+      "サービスサイト",
+      "アート",
+      "デザイン"
+    ],
+    "taste": [],
+    "date": "2026-03",
+    "starred": false,
+    "firstSeen": "2026-04-19T11:40:43.578Z",
+    "isDead": false,
+    "lastCheckedAt": "2026-11-02T08:53:47.571Z"
+  },
+  {
     "id": "49972c09cc85",
     "title": "JAFTAS",
     "url": "https://jaftas.jp/",
@@ -33086,6 +33092,26 @@
     "date": "2026-03",
     "starred": false,
     "firstSeen": "2026-11-20T05:50:55.674Z"
+  },
+  {
+    "id": "97f2ede7afe4",
+    "title": "ベリーマン株式会社",
+    "url": "https://veryman.jp/",
+    "thumbnailUrl": "https://data.81-web.com/wp-content/uploads/2026/03/260312-640x480.jpg",
+    "source": "81web",
+    "category": [
+      "コーポレートサイト",
+      "企画",
+      "制作",
+      "開発"
+    ],
+    "taste": [],
+    "agency": "EVOWORX",
+    "date": "2026-03",
+    "starred": false,
+    "firstSeen": "2026-04-19T11:40:43.578Z",
+    "isDead": false,
+    "lastCheckedAt": "2026-11-02T08:53:50.863Z"
   },
   {
     "id": "a78ed42d3960",
@@ -43203,6 +43229,284 @@
     "firstSeen": "2026-11-20T05:50:55.674Z"
   },
   {
+    "id": "28daa0b5f669",
+    "title": "寛斎スーパースタジオ",
+    "url": "https://www.kansai-y.com/",
+    "thumbnailUrl": "https://api.s5-style.com/media/post-images/4ve3sfknmzwh-1400x1050.webp",
+    "source": "s5style",
+    "category": [
+      "デザイン･制作･開発会社"
+    ],
+    "taste": [
+      "スクロールエフェクト",
+      "モチーフ 円•曲線",
+      "グリッドデザイン",
+      "モチーフ 幾何学"
+    ],
+    "date": "2026-12",
+    "starred": false,
+    "firstSeen": "2026-12-02T10:13:33.600Z"
+  },
+  {
+    "id": "7aaf8bcb55d6",
+    "title": "NELL ブランドリニューアル",
+    "url": "https://nell.life/brand-renewal",
+    "thumbnailUrl": "https://api.s5-style.com/media/post-images/7hpfza94wci8-1400x1050.webp",
+    "source": "s5style",
+    "category": [
+      "ランディングページ",
+      "プロダクトサイト",
+      "ECサイト",
+      "インテリア･家具･雑貨"
+    ],
+    "taste": [
+      "タイポグラフィー･文字",
+      "写真･フォトディレクション",
+      "動画･映像",
+      "パララックス",
+      "UI フラット"
+    ],
+    "date": "2026-12",
+    "starred": false,
+    "firstSeen": "2026-12-02T10:13:33.600Z"
+  },
+  {
+    "id": "dae6c3431eb0",
+    "title": "株式会社マニシュ / Manishu, Inc.",
+    "url": "https://manishu.jp/",
+    "thumbnailUrl": "https://api.s5-style.com/media/post-images/ok3n2e7tz9ru-2800x2100.webp",
+    "source": "s5style",
+    "category": [
+      "デザイン･制作･開発会社",
+      "その他",
+      "アート･芸術"
+    ],
+    "taste": [
+      "パララックス",
+      "スクロールエフェクト",
+      "映像 シネマグラフ"
+    ],
+    "date": "2026-12",
+    "starred": false,
+    "firstSeen": "2026-12-02T10:13:33.600Z"
+  },
+  {
+    "id": "49d9d27a2016",
+    "title": "株式会社BUTAI",
+    "url": "https://butai.link/",
+    "thumbnailUrl": "https://api.s5-style.com/media/post-images/l8nrkwj4dyi1-2800x2100.webp",
+    "source": "s5style",
+    "category": [
+      "BtoCコーポレートサイト",
+      "HR･タレントマネジメント"
+    ],
+    "taste": [
+      "グラフィカル･コラージュ",
+      "タイポグラフィー･文字",
+      "3Dアニメーション･3Dモデル",
+      "イラスト"
+    ],
+    "date": "2026-12",
+    "starred": false,
+    "firstSeen": "2026-12-02T10:13:33.600Z"
+  },
+  {
+    "id": "9cb401ed4d46",
+    "title": "Paracelsus｜Webデザイン・フロントエンド開発",
+    "url": "https://paracelsus.jp/",
+    "thumbnailUrl": "https://api.s5-style.com/media/post-images/v467lw3zp2rf-2800x2100.webp",
+    "source": "s5style",
+    "category": [
+      "ポートフォリオ･アーティストサイト"
+    ],
+    "taste": [
+      "タイポグラフィー･文字"
+    ],
+    "date": "2026-12",
+    "starred": false,
+    "firstSeen": "2026-12-02T10:13:33.600Z"
+  },
+  {
+    "id": "ee646d791f5d",
+    "title": "Learn Arduino Visually",
+    "url": "https://learnarduino.org/",
+    "thumbnailUrl": "https://api.s5-style.com/media/post-images/528jr6dx9aos-2800x2100.webp",
+    "source": "s5style",
+    "category": [
+      "Webアプリ･SaaS･サービスサイト",
+      "IT･コンピューター･テクノロジー"
+    ],
+    "taste": [
+      "イラスト",
+      "グリッドデザイン"
+    ],
+    "date": "2026-12",
+    "starred": false,
+    "firstSeen": "2026-12-02T10:13:33.600Z"
+  },
+  {
+    "id": "51bb898e71f3",
+    "title": "WORKSTYLE RESEARCH LAB.",
+    "url": "https://workstyle-lab.kokuyo.com/",
+    "thumbnailUrl": "https://api.s5-style.com/media/post-images/gjoeh14udmf9-2800x2100.webp",
+    "source": "s5style",
+    "category": [
+      "ポータルサイト",
+      "生活用品･物販"
+    ],
+    "taste": [
+      "タイポグラフィー･文字",
+      "モチーフ 円•曲線"
+    ],
+    "date": "2026-12",
+    "starred": false,
+    "firstSeen": "2026-12-02T10:13:33.600Z"
+  },
+  {
+    "id": "70f56f8e5a05",
+    "title": "E-1グランプリ2026 ～ECで一番効果があった施策選手権～",
+    "url": "https://corekara.co.jp/scratch/20261208_conference/",
+    "thumbnailUrl": "https://api.s5-style.com/media/post-images/1rike98hy3zb-1600x1200.webp",
+    "source": "s5style",
+    "category": [
+      "特設サイト",
+      "ランディングページ",
+      "IT･コンピューター･テクノロジー",
+      "その他"
+    ],
+    "taste": [
+      "グラフィカル･コラージュ",
+      "タイポグラフィー･文字",
+      "イラスト",
+      "スクロールエフェクト",
+      "パララックス"
+    ],
+    "date": "2026-12",
+    "starred": false,
+    "firstSeen": "2026-12-02T10:13:33.600Z"
+  },
+  {
+    "id": "ab6350a112b3",
+    "title": "株式会社Jaloucr",
+    "url": "https://jaloucr.com/",
+    "thumbnailUrl": "https://api.s5-style.com/media/post-images/akrx34yqjzp2-2800x2100.webp",
+    "source": "s5style",
+    "category": [
+      "BtoCコーポレートサイト",
+      "車･バイク･自転車"
+    ],
+    "taste": [
+      "グラフィカル･コラージュ"
+    ],
+    "date": "2026-12",
+    "starred": false,
+    "firstSeen": "2026-12-02T10:13:33.600Z"
+  },
+  {
+    "id": "010e6813976b",
+    "title": "敷島製パン｜Pascoの夜パンLP",
+    "url": "https://www.pasconet.co.jp/yorupan/",
+    "thumbnailUrl": "https://api.s5-style.com/media/post-images/5xz9k1ohcrpf-2800x2100.webp",
+    "source": "s5style",
+    "category": [
+      "ランディングページ",
+      "飲料･食品･メーカー"
+    ],
+    "taste": [
+      "イラスト"
+    ],
+    "date": "2026-12",
+    "starred": false,
+    "firstSeen": "2026-12-02T10:13:33.600Z"
+  },
+  {
+    "id": "d027148d846d",
+    "title": " 山田美術印刷株式会社",
+    "url": "https://www.yamada-art.co.jp/",
+    "thumbnailUrl": "https://api.s5-style.com/media/post-images/05jubtrzl7x8-2800x2100.webp",
+    "source": "s5style",
+    "category": [
+      "BtoBコーポレートサイト",
+      "出版･印刷"
+    ],
+    "taste": [
+      "グラフィカル･コラージュ"
+    ],
+    "date": "2026-12",
+    "starred": false,
+    "firstSeen": "2026-12-02T10:13:33.600Z"
+  },
+  {
+    "id": "5c840ec33b6e",
+    "title": "カツべ歯科クリニック ",
+    "url": "https://www.katsube-dc.com/",
+    "thumbnailUrl": "https://api.s5-style.com/media/post-images/dl4nce9x2a7p-2800x2100.webp",
+    "source": "s5style",
+    "category": [
+      "学校･教育･医療･福祉"
+    ],
+    "taste": [],
+    "date": "2026-12",
+    "starred": false,
+    "firstSeen": "2026-12-02T10:13:33.600Z"
+  },
+  {
+    "id": "e59eb1a9b71e",
+    "title": "敷島製パン｜Pasco 新卒採用サイト",
+    "url": "https://www.pasconet.co.jp/recruit/",
+    "thumbnailUrl": "https://api.s5-style.com/media/post-images/f9gp041hu7iw-2800x2100.webp",
+    "source": "s5style",
+    "category": [
+      "採用･仕事･アルバイトサイト",
+      "飲料･食品･メーカー"
+    ],
+    "taste": [
+      "イラスト",
+      "モチーフ 円•曲線"
+    ],
+    "date": "2026-12",
+    "starred": false,
+    "firstSeen": "2026-12-02T10:13:33.600Z"
+  },
+  {
+    "id": "ea94bf92cced",
+    "title": "株式会社hemonomos",
+    "url": "https://www.hemonomos.com/",
+    "thumbnailUrl": "https://api.s5-style.com/media/post-images/6n7va0z28egb-1600x1200.webp",
+    "source": "s5style",
+    "category": [
+      "デザイン･制作･開発会社",
+      "IT･コンピューター･テクノロジー"
+    ],
+    "taste": [
+      "スクロールエフェクト",
+      "グリッドデザイン"
+    ],
+    "date": "2026-12",
+    "starred": false,
+    "firstSeen": "2026-12-02T10:13:33.600Z"
+  },
+  {
+    "id": "e99354b280ae",
+    "title": "株式会社BUDDICA",
+    "url": "https://buddica.co.jp/",
+    "thumbnailUrl": "https://api.s5-style.com/media/post-images/hi468g7xp3nb-1600x1200.webp",
+    "source": "s5style",
+    "category": [
+      "BtoCコーポレートサイト",
+      "車･バイク･自転車"
+    ],
+    "taste": [
+      "イラスト",
+      "写真･フォトディレクション",
+      "動画･映像",
+      "スクロールエフェクト"
+    ],
+    "date": "2026-12",
+    "starred": false,
+    "firstSeen": "2026-12-02T10:13:33.600Z"
+  },
+  {
     "id": "2b6ff99022c1",
     "title": "会社情報 | サントリーウエルネス",
     "url": "https://www.suntory-kenko.com/company/",
@@ -43440,28 +43744,6 @@
     "firstSeen": "2026-11-27T06:48:51.821Z"
   },
   {
-    "id": "5824902fc64d",
-    "title": "MIO DAIKANYAMA",
-    "url": "https://miodaikanyama.com/",
-    "thumbnailUrl": "https://api.s5-style.com/media/post-images/6s3bu2h1gt4e-2800x2100.webp",
-    "source": "s5style",
-    "category": [
-      "BtoCコーポレートサイト",
-      "採用･仕事･アルバイトサイト",
-      "美容･健康･化粧品･コスメ･サロン"
-    ],
-    "taste": [
-      "タイポグラフィー･文字",
-      "写真･フォトディレクション",
-      "動画･映像",
-      "スクロールエフェクト",
-      "パララックス"
-    ],
-    "date": "2026-12",
-    "starred": false,
-    "firstSeen": "2026-11-26T21:04:19.647Z"
-  },
-  {
     "id": "c5d82b233ab4",
     "title": "たぬきの道具",
     "url": "https://dougu.tanukie.jp/",
@@ -43536,27 +43818,6 @@
     "date": "2026-12",
     "starred": false,
     "firstSeen": "2026-11-25T07:05:03.979Z"
-  },
-  {
-    "id": "feecc788e3d7",
-    "title": "イラストレーターユニットURAMABUTA",
-    "url": "https://uramabuta.com/",
-    "thumbnailUrl": "https://api.s5-style.com/media/post-images/iyqw6ame4rl7-2800x2100.webp",
-    "source": "s5style",
-    "category": [
-      "ポートフォリオ･アーティストサイト",
-      "アート･芸術"
-    ],
-    "taste": [
-      "Webカメラ",
-      "3Dアニメーション･3Dモデル",
-      "イラスト",
-      "動画･映像",
-      "スクロールエフェクト"
-    ],
-    "date": "2026-12",
-    "starred": false,
-    "firstSeen": "2026-11-24T22:03:43.939Z"
   },
   {
     "id": "7ba53cce812e",
@@ -43827,22 +44088,6 @@
     "firstSeen": "2026-11-21T18:50:20.022Z"
   },
   {
-    "id": "0d4d8bb1bf2e",
-    "title": "FOLTEK Creative Studio",
-    "url": "https://foltek.jp/",
-    "thumbnailUrl": "https://api.s5-style.com/media/post-images/qm36bipljd0g-2800x2100.webp",
-    "source": "s5style",
-    "category": [
-      "映像･写真プロダクション"
-    ],
-    "taste": [
-      "動画･映像"
-    ],
-    "date": "2026-12",
-    "starred": false,
-    "firstSeen": "2026-11-21T18:50:20.022Z"
-  },
-  {
     "id": "542275143e62",
     "title": "中央開発株式会社 | 見えない大地に、見える未来を。",
     "url": "https://www.ckcnet.co.jp/",
@@ -43878,24 +44123,6 @@
     "date": "2026-12",
     "starred": false,
     "firstSeen": "2026-11-21T18:50:20.022Z"
-  },
-  {
-    "id": "8b5c3bb07262",
-    "title": "KINDAI GRAFFITI｜近畿大学",
-    "url": "https://kindai-graffiti.kindai.ac.jp/",
-    "thumbnailUrl": "https://api.s5-style.com/media/post-images/r1twvxy9moeb-2800x2100.webp",
-    "source": "s5style",
-    "category": [
-      "オウンドメディアサイト",
-      "学校･教育･医療･福祉"
-    ],
-    "taste": [
-      "グラフィカル･コラージュ",
-      "タイポグラフィー･文字"
-    ],
-    "date": "2026-12",
-    "starred": false,
-    "firstSeen": "2026-11-16T07:11:14.790Z"
   },
   {
     "id": "075d5297fa95",
@@ -45371,6 +45598,25 @@
     "firstSeen": "2026-10-16T16:09:28.784Z",
     "isDead": false,
     "lastCheckedAt": "2026-11-02T09:00:17.347Z"
+  },
+  {
+    "id": "7a5f79cbeab2",
+    "title": "日本デザインセンター オンスクリーン制作室",
+    "url": "https://ndcosd.jp/",
+    "thumbnailUrl": "https://api.s5-style.com/media/post-images/wspky6bmizj9-2800x2100.webp",
+    "source": "s5style",
+    "category": [
+      "デザイン･制作･開発会社",
+      "IT･コンピューター･テクノロジー"
+    ],
+    "taste": [
+      "UI フラット",
+      "グリッドデザイン",
+      "モチーフ 線"
+    ],
+    "date": "2026-12",
+    "starred": false,
+    "firstSeen": "2026-12-02T10:13:33.600Z"
   },
   {
     "id": "edf911a9bfd1",
@@ -47708,172 +47954,6 @@
     "date": "2026-12",
     "starred": false,
     "firstSeen": "2026-11-16T07:11:14.790Z"
-  },
-  {
-    "id": "093333bc6267",
-    "title": "サイバーガード株式会社",
-    "url": "https://cyber-guard.co.jp/",
-    "thumbnailUrl": "https://api.s5-style.com/media/post-images/u2gc139larky-2800x2100.webp",
-    "source": "s5style",
-    "category": [
-      "uncategorized"
-    ],
-    "taste": [],
-    "date": "2026-12",
-    "starred": false,
-    "firstSeen": "2026-07-26T03:07:37.348Z",
-    "isDead": false,
-    "lastCheckedAt": "2026-11-02T09:00:51.714Z"
-  },
-  {
-    "id": "933cf9e7f750",
-    "title": "J.B.Goode株式会社",
-    "url": "https://www.jbgoode.jp/?utm_source=s5style&utm_medium=referral",
-    "thumbnailUrl": "https://api.s5-style.com/media/post-images/k6ry4bgwfocd-2800x2100.webp",
-    "source": "s5style",
-    "category": [
-      "BtoBコーポレートサイト",
-      "キュレーションメディアサイト",
-      "デザイン･制作･開発会社",
-      "オウンドメディアサイト",
-      "IT･コンピューター･テクノロジー"
-    ],
-    "taste": [
-      "タイポグラフィー･文字",
-      "UI フラット",
-      "グリッドデザイン",
-      "モチーフ 線"
-    ],
-    "date": "2026-12",
-    "starred": false,
-    "firstSeen": "2026-07-24T02:58:23.178Z",
-    "isDead": false,
-    "lastCheckedAt": "2026-11-02T09:00:53.306Z"
-  },
-  {
-    "id": "c56a3920c9f3",
-    "title": "日本酸素エンジニアリング 採用サイト",
-    "url": "https://nse.jp.nipponsanso.com/recruit-site/",
-    "thumbnailUrl": "https://api.s5-style.com/media/post-images/nvl5dy3q74fj-1400x1050.webp",
-    "source": "s5style",
-    "category": [
-      "採用･仕事･アルバイトサイト",
-      "建築･建設･不動産･家"
-    ],
-    "taste": [],
-    "date": "2026-12",
-    "starred": false,
-    "firstSeen": "2026-07-20T03:33:29.704Z",
-    "isDead": false,
-    "lastCheckedAt": "2026-11-02T09:00:50.823Z"
-  },
-  {
-    "id": "769d48d3c977",
-    "title": "医療法人泰山会",
-    "url": "https://taizankai.org/",
-    "thumbnailUrl": "https://api.s5-style.com/media/post-images/m9t7h84lnjfc-1600x1200.webp",
-    "source": "s5style",
-    "category": [
-      "BtoCコーポレートサイト",
-      "学校･教育･医療･福祉"
-    ],
-    "taste": [
-      "モチーフ 円•曲線",
-      "モチーフ 線"
-    ],
-    "date": "2026-12",
-    "starred": false,
-    "firstSeen": "2026-07-17T02:56:40.163Z",
-    "isDead": false,
-    "lastCheckedAt": "2026-11-02T09:00:53.878Z"
-  },
-  {
-    "id": "9931f28025f6",
-    "title": "株式会社シバタ　公式サイト",
-    "url": "https://shibata-liquor.jp/",
-    "thumbnailUrl": "https://api.s5-style.com/media/post-images/qxfito5mh4s1-2800x2100.webp",
-    "source": "s5style",
-    "category": [
-      "BtoBコーポレートサイト",
-      "飲料･食品･メーカー"
-    ],
-    "taste": [
-      "タイポグラフィー･文字",
-      "UI フラット",
-      "グリッドデザイン"
-    ],
-    "date": "2026-12",
-    "starred": false,
-    "firstSeen": "2026-07-16T02:55:48.661Z",
-    "isDead": false,
-    "lastCheckedAt": "2026-11-02T09:00:52.291Z"
-  },
-  {
-    "id": "ac40fa4fa6ef",
-    "title": "株式会社デジタルマーケティングジャパン 採用サイト",
-    "url": "https://dmj-japan.co.jp/recruit/",
-    "thumbnailUrl": "https://api.s5-style.com/media/post-images/bnfh1q6kjg9x-2800x2100.webp",
-    "source": "s5style",
-    "category": [
-      "採用･仕事･アルバイトサイト",
-      "IT･コンピューター･テクノロジー"
-    ],
-    "taste": [
-      "タイポグラフィー･文字",
-      "写真･フォトディレクション",
-      "スクロールエフェクト"
-    ],
-    "date": "2026-12",
-    "starred": false,
-    "firstSeen": "2026-07-15T11:07:03.155Z",
-    "isDead": false,
-    "lastCheckedAt": "2026-11-02T08:53:05.630Z"
-  },
-  {
-    "id": "9ca8a166a44c",
-    "title": "KAWAII FRIENDS PUKA PUKA PARK",
-    "url": "https://pukapuka-park.com/",
-    "thumbnailUrl": "https://api.s5-style.com/media/post-images/oda9yuje7q5s-2800x2100.webp",
-    "source": "s5style",
-    "category": [
-      "特設サイト",
-      "ポータルサイト",
-      "ランディングページ",
-      "美術館･イベント"
-    ],
-    "taste": [
-      "スクロールエフェクト",
-      "パララックス",
-      "モチーフ 円•曲線",
-      "ロゴデザイン"
-    ],
-    "date": "2026-12",
-    "starred": false,
-    "firstSeen": "2026-07-14T02:49:46.123Z",
-    "isDead": false,
-    "lastCheckedAt": "2026-11-02T09:00:53.409Z"
-  },
-  {
-    "id": "d08d09662666",
-    "title": "あかつきコード制作室",
-    "url": "https://akatsuki-code.com/",
-    "thumbnailUrl": "https://api.s5-style.com/media/post-images/jl63thn91vf8-1600x1200.webp",
-    "source": "s5style",
-    "category": [
-      "ランディングページ",
-      "デザイン･制作･開発会社",
-      "ポートフォリオ･アーティストサイト",
-      "IT･コンピューター･テクノロジー"
-    ],
-    "taste": [
-      "アイコン･ピクトグラム",
-      "モチーフ 線"
-    ],
-    "date": "2026-12",
-    "starred": false,
-    "firstSeen": "2026-07-12T03:18:46.073Z",
-    "isDead": true,
-    "lastCheckedAt": "2026-11-02T09:00:52.119Z"
   },
   {
     "id": "aca6228b5e3b",
