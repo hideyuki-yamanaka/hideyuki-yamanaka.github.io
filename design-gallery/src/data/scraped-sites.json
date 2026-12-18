@@ -9746,6 +9746,20 @@
     "lastCheckedAt": "2026-12-02T23:53:01.047Z"
   },
   {
+    "id": "c0e89ea1f3e1",
+    "title": "株式会社つうけんアドバンスシステムズ",
+    "url": "https://www.tads.co.jp/",
+    "thumbnailUrl": "https://webdesignclip.com/wp-content/uploads/jp20261218_01-498x328.jpg",
+    "source": "webdesignclip",
+    "category": [
+      "企業サイト・事務所・ビジネス"
+    ],
+    "taste": [],
+    "date": "2026-12",
+    "starred": false,
+    "firstSeen": "2026-12-18T04:02:28.551Z"
+  },
+  {
     "id": "fbf4d534f0dc",
     "title": "ケサランパサラン | 採用サイト",
     "url": "https://www.kesalanpatharan.co.jp/recruit/",
@@ -14007,22 +14021,6 @@
     "firstSeen": "2026-11-16T07:11:14.790Z",
     "isDead": false,
     "lastCheckedAt": "2026-12-02T23:53:49.082Z"
-  },
-  {
-    "id": "36361e2a18d5",
-    "title": "Sumu Ueno East",
-    "url": "https://service.sumu-hotel.com/ja/ueno-east/",
-    "thumbnailUrl": "https://webdesignclip.com/wp-content/uploads/jp20260306_01-498x328.jpg",
-    "source": "webdesignclip",
-    "category": [
-      "ホテル・旅館・宿泊"
-    ],
-    "taste": [],
-    "date": "2026-03",
-    "starred": false,
-    "firstSeen": "2026-06-13T04:08:32.368Z",
-    "isDead": false,
-    "lastCheckedAt": "2026-12-02T23:53:46.525Z"
   },
   {
     "id": "1dedec3810a7",
@@ -41887,18 +41885,44 @@
     "firstSeen": "2026-12-12T05:13:30.157Z"
   },
   {
-    "id": "a48ae9903105",
-    "title": "Nereo | Seedance 2.6 AI Video Model",
-    "url": "https://www.nereo.io/seedance-2-6",
-    "thumbnailUrl": "https://api.s5-style.com/media/post-images/dyp9nvogra3z-1600x1200.webp",
+    "id": "24c34cbc37a4",
+    "title": "ドラえもんヒールローファー特設サイト",
+    "url": "https://www.haruta-shoes.co.jp/doraemoncollection2026/",
+    "thumbnailUrl": "https://api.s5-style.com/media/post-images/gtwacnfpvh9o-2800x2100.webp",
     "source": "s5style",
     "category": [
-      "uncategorized"
+      "ポータルサイト",
+      "モバイルサイト",
+      "特設サイト",
+      "ランディングページ",
+      "プロダクトサイト"
     ],
-    "taste": [],
+    "taste": [
+      "イラスト",
+      "スクロールエフェクト",
+      "パララックス",
+      "モチーフ 円•曲線"
+    ],
     "date": "2026-12",
     "starred": false,
-    "firstSeen": "2026-12-17T17:48:09.766Z"
+    "firstSeen": "2026-12-18T04:02:28.551Z"
+  },
+  {
+    "id": "b6a69f69b3ff",
+    "title": "株式会社 岡田電気工事｜コーポレートサイト",
+    "url": "https://okada-dk.com/",
+    "thumbnailUrl": "https://api.s5-style.com/media/post-images/s5ov8ezck6u4-2800x2100.webp",
+    "source": "s5style",
+    "category": [
+      "BtoBコーポレートサイト",
+      "建築･建設･不動産･家"
+    ],
+    "taste": [
+      "スクロールエフェクト"
+    ],
+    "date": "2026-12",
+    "starred": false,
+    "firstSeen": "2026-12-18T04:02:28.551Z"
   },
   {
     "id": "31ea4b356beb",
@@ -46504,29 +46528,6 @@
     "firstSeen": "2026-08-19T01:27:23.017Z",
     "isDead": false,
     "lastCheckedAt": "2026-12-02T23:58:26.471Z"
-  },
-  {
-    "id": "f76b546f2423",
-    "title": "株式会社アレグロマジック",
-    "url": "https://all.jp/",
-    "thumbnailUrl": "https://api.s5-style.com/media/post-images/70dijhwleyax-2800x2100.webp",
-    "source": "s5style",
-    "category": [
-      "BtoBコーポレートサイト",
-      "デザイン･制作･開発会社",
-      "IT･コンピューター･テクノロジー"
-    ],
-    "taste": [
-      "アイコン･ピクトグラム",
-      "UI フラット",
-      "モチーフ 円•曲線",
-      "モチーフ 線"
-    ],
-    "date": "2026-12",
-    "starred": false,
-    "firstSeen": "2026-08-17T01:34:01.374Z",
-    "isDead": false,
-    "lastCheckedAt": "2026-12-02T23:58:27.695Z"
   },
   {
     "id": "aca6228b5e3b",
