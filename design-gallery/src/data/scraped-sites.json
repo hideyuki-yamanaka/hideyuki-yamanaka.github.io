@@ -14001,22 +14001,6 @@
     "lastCheckedAt": "2026-12-02T23:53:49.493Z"
   },
   {
-    "id": "ad74d1399bc7",
-    "title": "WGP",
-    "url": "https://www.wakasugi-bldg.jp/wgp/",
-    "thumbnailUrl": "https://webdesignclip.com/wp-content/uploads/jp20260309_03-498x328.jpg",
-    "source": "webdesignclip",
-    "category": [
-      "自動車・バイク・自転車"
-    ],
-    "taste": [],
-    "date": "2026-03",
-    "starred": false,
-    "firstSeen": "2026-04-19T11:40:43.578Z",
-    "isDead": false,
-    "lastCheckedAt": "2026-12-02T23:53:46.913Z"
-  },
-  {
     "id": "54c031166004",
     "title": "Klankbaan 1.0",
     "url": "https://klankbaan.com/",
@@ -20533,6 +20517,20 @@
     "lastCheckedAt": "2026-12-02T23:54:33.929Z"
   },
   {
+    "id": "cf7b2aa48de3",
+    "title": "DONDO",
+    "url": "https://dondoapp.jp/",
+    "thumbnailUrl": "https://lp.webdesignclip.com/wp-content/uploads/lp20261222_01-500x817.jpg",
+    "source": "webdesignclip",
+    "category": [
+      "アプリ・ソフトウェア"
+    ],
+    "taste": [],
+    "date": "2026-12",
+    "starred": false,
+    "firstSeen": "2026-12-22T05:35:56.752Z"
+  },
+  {
     "id": "891957061811",
     "title": "Plasma",
     "url": "https://www.plasma.org/",
@@ -23735,22 +23733,6 @@
     "firstSeen": "2026-04-19T11:40:43.578Z",
     "isDead": false,
     "lastCheckedAt": "2026-12-02T23:55:02.722Z"
-  },
-  {
-    "id": "cee44fe06eb7",
-    "title": "MUJI Labo（ムジラボ）｜無印良品",
-    "url": "https://www.muji.com/jp/ja/special-feature/clothes/mujilabo/",
-    "thumbnailUrl": "https://lp.webdesignclip.com/wp-content/uploads/lp20260212_01-500x817.jpg",
-    "source": "webdesignclip",
-    "category": [
-      "ファッション・アクセサリー"
-    ],
-    "taste": [],
-    "date": "2026-02",
-    "starred": false,
-    "firstSeen": "2026-04-19T11:40:43.578Z",
-    "isDead": false,
-    "lastCheckedAt": "2026-12-02T23:55:10.811Z"
   },
   {
     "id": "8719a750f6fe",
@@ -27053,6 +27035,23 @@
     "lastCheckedAt": "2026-12-02T23:55:40.072Z"
   },
   {
+    "id": "3932d11c5c89",
+    "title": "BARKEDGE Top Page",
+    "url": "https://barkedge.co.jp/",
+    "thumbnailUrl": "https://data.81-web.com/wp-content/uploads/2026/12/261222-640x480.jpg",
+    "source": "81web",
+    "category": [
+      "コーポレートサイト",
+      "企画",
+      "制作",
+      "開発"
+    ],
+    "taste": [],
+    "date": "2026-12",
+    "starred": false,
+    "firstSeen": "2026-12-22T05:35:56.752Z"
+  },
+  {
     "id": "045d5f7dadb9",
     "title": "Sphery（スフィアリー）— 世界遺産がわかる情報サイト",
     "url": "https://sphery.app/",
@@ -28276,6 +28275,694 @@
     "firstSeen": "2026-06-23T03:58:22.606Z",
     "isDead": false,
     "lastCheckedAt": "2026-12-02T23:55:52.798Z"
+  },
+  {
+    "id": "227b5c63ed91",
+    "title": "Kenichi Aikawa – Photographer",
+    "url": "https://aikawakenichi.com/",
+    "thumbnailUrl": "https://data.81-web.com/wp-content/uploads/2026/06/260622-1-640x480.jpg",
+    "source": "81web",
+    "category": [
+      "ポートフォリオサイト",
+      "アート",
+      "デザイン"
+    ],
+    "taste": [],
+    "agency": "Garden Eight",
+    "date": "2026-06",
+    "starred": false,
+    "firstSeen": "2026-12-22T05:35:56.752Z"
+  },
+  {
+    "id": "24ea57c61bd8",
+    "title": "東京インターハイスクール",
+    "url": "https://www.inter-highschool.ne.jp/",
+    "thumbnailUrl": "https://data.81-web.com/wp-content/uploads/2026/06/260618-640x480.jpg",
+    "source": "81web",
+    "category": [
+      "ブランド",
+      "サービスサイト",
+      "学校",
+      "教育機関"
+    ],
+    "taste": [],
+    "date": "2026-06",
+    "starred": false,
+    "firstSeen": "2026-12-22T05:35:56.752Z"
+  },
+  {
+    "id": "4245e8bfd02f",
+    "title": "First Trade Ltd.",
+    "url": "https://worldftl.com/",
+    "thumbnailUrl": "https://data.81-web.com/wp-content/uploads/2026/06/260617-640x480.jpg",
+    "source": "81web",
+    "category": [
+      "コーポレートサイト",
+      "健康",
+      "医療",
+      "病院"
+    ],
+    "taste": [],
+    "date": "2026-06",
+    "starred": false,
+    "firstSeen": "2026-12-22T05:35:56.752Z"
+  },
+  {
+    "id": "e943006e79ff",
+    "title": "ＡＢＣライフィズ株式会社",
+    "url": "https://www.abc-lifewith.co.jp/",
+    "thumbnailUrl": "https://data.81-web.com/wp-content/uploads/2026/06/260616-640x480.jpg",
+    "source": "81web",
+    "category": [
+      "コーポレートサイト",
+      "暮らし",
+      "建築",
+      "不動産"
+    ],
+    "taste": [],
+    "date": "2026-06",
+    "starred": false,
+    "firstSeen": "2026-12-22T05:35:56.752Z"
+  },
+  {
+    "id": "8f423280370b",
+    "title": "WORKEST by 平田タイル",
+    "url": "https://workest.hiratatile.co.jp/",
+    "thumbnailUrl": "https://data.81-web.com/wp-content/uploads/2026/06/260615-1-640x480.jpg",
+    "source": "81web",
+    "category": [
+      "ブランド",
+      "サービスサイト",
+      "暮らし",
+      "建築",
+      "不動産"
+    ],
+    "taste": [],
+    "date": "2026-06",
+    "starred": false,
+    "firstSeen": "2026-12-22T05:35:56.752Z"
+  },
+  {
+    "id": "4ae84ba02b5f",
+    "title": "M＆Aバリューエンジニアリング",
+    "url": "https://ma-ve.co.jp/",
+    "thumbnailUrl": "https://data.81-web.com/wp-content/uploads/2026/06/260615-640x480.jpg",
+    "source": "81web",
+    "category": [
+      "コーポレートサイト",
+      "コンサルティング",
+      "マーケティング"
+    ],
+    "taste": [],
+    "date": "2026-06",
+    "starred": false,
+    "firstSeen": "2026-12-22T05:35:56.752Z"
+  },
+  {
+    "id": "cbfd1a274c50",
+    "title": "株式会社リプロワールド | 事故車の買取に強みをもつ中古車買取企業",
+    "url": "https://www.world-com.co.jp/",
+    "thumbnailUrl": "https://data.81-web.com/wp-content/uploads/2026/06/260610-640x480.jpg",
+    "source": "81web",
+    "category": [
+      "コーポレートサイト",
+      "自動車",
+      "バイク",
+      "自転車"
+    ],
+    "taste": [],
+    "date": "2026-06",
+    "starred": false,
+    "firstSeen": "2026-12-22T05:35:56.752Z"
+  },
+  {
+    "id": "1c62c460cdd9",
+    "title": "vivace | 女性向けコンテンツに強い、編集プロダクション",
+    "url": "https://vivace-inc.co.jp/",
+    "thumbnailUrl": "https://data.81-web.com/wp-content/uploads/2026/06/260609-1-640x480.jpg",
+    "source": "81web",
+    "category": [
+      "コーポレートサイト",
+      "編集",
+      "出版",
+      "印刷"
+    ],
+    "taste": [],
+    "date": "2026-06",
+    "starred": false,
+    "firstSeen": "2026-12-22T05:35:56.752Z"
+  },
+  {
+    "id": "62e05d4e27b0",
+    "title": "中田工芸株式会社｜企業サイト | 中田工芸株式会社のコーポレートサイトです。職人の技術で上質な木製ハンガーを製造し、業務用からギフトとして選ばれるNAKATA HANGERまで、用途に合わせた一品を国",
+    "url": "https://www.nakatakogei.com/",
+    "thumbnailUrl": "https://data.81-web.com/wp-content/uploads/2026/06/260609-640x480.jpg",
+    "source": "81web",
+    "category": [
+      "コーポレートサイト",
+      "機械",
+      "電機",
+      "工業",
+      "流通"
+    ],
+    "taste": [],
+    "agency": "Will Style",
+    "date": "2026-06",
+    "starred": false,
+    "firstSeen": "2026-12-22T05:35:56.752Z"
+  },
+  {
+    "id": "9668fe65ddc9",
+    "title": "豊田自動織機技能専修学園",
+    "url": "https://gakuen.toyota-shokki.co.jp/",
+    "thumbnailUrl": "https://data.81-web.com/wp-content/uploads/2026/06/260604-640x480.jpg",
+    "source": "81web",
+    "category": [
+      "ブランド",
+      "サービスサイト",
+      "学校",
+      "教育機関"
+    ],
+    "taste": [],
+    "date": "2026-06",
+    "starred": false,
+    "firstSeen": "2026-12-22T05:35:56.752Z"
+  },
+  {
+    "id": "232d777fc64c",
+    "title": "JINS HOLDINGS",
+    "url": "https://jinsholdings.com/jp/ja",
+    "thumbnailUrl": "https://data.81-web.com/wp-content/uploads/2026/05/260601-640x480.jpg",
+    "source": "81web",
+    "category": [
+      "コーポレートサイト",
+      "ファッション"
+    ],
+    "taste": [],
+    "date": "2026-06",
+    "starred": false,
+    "firstSeen": "2026-12-22T05:35:56.752Z"
+  },
+  {
+    "id": "7cdcc78dd34d",
+    "title": "Apple Base「子ども第三の居場所」｜学校でもない、家でもない 子どもの新しい居場所",
+    "url": "https://applebase.org/",
+    "thumbnailUrl": "https://data.81-web.com/wp-content/uploads/2026/05/260527-1-640x480.jpg",
+    "source": "81web",
+    "category": [
+      "ブランド",
+      "サービスサイト",
+      "地域",
+      "行政",
+      "福祉"
+    ],
+    "taste": [],
+    "agency": "Re:design",
+    "date": "2026-05",
+    "starred": false,
+    "firstSeen": "2026-12-22T05:35:56.752Z"
+  },
+  {
+    "id": "836a9b3f874c",
+    "title": "長野県善光寺平土地改良区 | 長野県長野市",
+    "url": "https://zenkojidaira.or.jp/",
+    "thumbnailUrl": "https://data.81-web.com/wp-content/uploads/2026/05/260525-1-640x480.jpg",
+    "source": "81web",
+    "category": [
+      "ブランド",
+      "サービスサイト",
+      "地域",
+      "行政",
+      "福祉"
+    ],
+    "taste": [],
+    "agency": "デザインスタジオ・エル",
+    "date": "2026-05",
+    "starred": false,
+    "firstSeen": "2026-12-22T05:35:56.752Z"
+  },
+  {
+    "id": "e10fc9d9c65d",
+    "title": "soine",
+    "url": "https://soine.jp/",
+    "thumbnailUrl": "https://data.81-web.com/wp-content/uploads/2026/05/260522-1-640x480.jpg",
+    "source": "81web",
+    "category": [
+      "ブランド",
+      "サービスサイト",
+      "企画",
+      "制作",
+      "開発"
+    ],
+    "taste": [],
+    "date": "2026-05",
+    "starred": false,
+    "firstSeen": "2026-12-22T05:35:56.752Z"
+  },
+  {
+    "id": "8a097c4da482",
+    "title": "京鼎樓 （ジンディンロウ）",
+    "url": "https://jin-din-rou.net/",
+    "thumbnailUrl": "https://data.81-web.com/wp-content/uploads/2026/05/260522-640x480.jpg",
+    "source": "81web",
+    "category": [
+      "ブランド",
+      "サービスサイト",
+      "飲料",
+      "食品"
+    ],
+    "taste": [],
+    "agency": "5ive",
+    "date": "2026-05",
+    "starred": false,
+    "firstSeen": "2026-12-22T05:35:56.752Z"
+  },
+  {
+    "id": "50a9b66c2c99",
+    "title": "SHOGUN PIZZA",
+    "url": "https://shogunpizza.com/",
+    "thumbnailUrl": "https://data.81-web.com/wp-content/uploads/2026/05/260521-1-640x480.jpg",
+    "source": "81web",
+    "category": [
+      "ブランド",
+      "サービスサイト",
+      "飲料",
+      "食品"
+    ],
+    "taste": [],
+    "date": "2026-05",
+    "starred": false,
+    "firstSeen": "2026-12-22T05:35:56.752Z"
+  },
+  {
+    "id": "c34c37bf705b",
+    "title": "TOP | ハニワエンタープライズ | 820Enterprise",
+    "url": "https://820e.co.jp/",
+    "thumbnailUrl": "https://data.81-web.com/wp-content/uploads/2026/05/260520-1-640x480.jpg",
+    "source": "81web",
+    "category": [
+      "コーポレートサイト",
+      "企画",
+      "制作",
+      "開発"
+    ],
+    "taste": [],
+    "date": "2026-05",
+    "starred": false,
+    "firstSeen": "2026-12-22T05:35:56.752Z"
+  },
+  {
+    "id": "7543d151c996",
+    "title": "城山熊野神社オフィシャルサイト",
+    "url": "https://shiroyamakumano-jinja.jp/",
+    "thumbnailUrl": "https://data.81-web.com/wp-content/uploads/2026/05/260518-640x480.jpg",
+    "source": "81web",
+    "category": [
+      "ブランド",
+      "サービスサイト",
+      "冠婚葬祭",
+      "神社仏閣"
+    ],
+    "taste": [],
+    "date": "2026-05",
+    "starred": false,
+    "firstSeen": "2026-12-22T05:35:56.752Z"
+  },
+  {
+    "id": "c3b6bdeb30e6",
+    "title": "リバネスナレッジ – Leave a Nest Knowledge",
+    "url": "https://k.lne.st/",
+    "thumbnailUrl": "https://data.81-web.com/wp-content/uploads/2026/05/260514-640x480.jpg",
+    "source": "81web",
+    "category": [
+      "コーポレートサイト",
+      "コンサルティング",
+      "マーケティング"
+    ],
+    "taste": [],
+    "date": "2026-05",
+    "starred": false,
+    "firstSeen": "2026-12-22T05:35:56.752Z"
+  },
+  {
+    "id": "2e093a1b6e56",
+    "title": "株式会社 電算情報技研",
+    "url": "https://densanjoho.co.jp/",
+    "thumbnailUrl": "https://data.81-web.com/wp-content/uploads/2026/05/260513-640x480.jpg",
+    "source": "81web",
+    "category": [
+      "コーポレートサイト",
+      "企画",
+      "制作",
+      "開発"
+    ],
+    "taste": [],
+    "agency": "TRACE",
+    "date": "2026-05",
+    "starred": false,
+    "firstSeen": "2026-12-22T05:35:56.752Z"
+  },
+  {
+    "id": "ba6935c751d2",
+    "title": "Nakano portfolio",
+    "url": "https://nakanoffffff.xyz/index.html",
+    "thumbnailUrl": "https://data.81-web.com/wp-content/uploads/2026/05/260512-1-640x480.jpg",
+    "source": "81web",
+    "category": [
+      "ポートフォリオサイト",
+      "アート",
+      "デザイン"
+    ],
+    "taste": [],
+    "date": "2026-05",
+    "starred": false,
+    "firstSeen": "2026-12-22T05:35:56.752Z"
+  },
+  {
+    "id": "7030f03d33b5",
+    "title": "国分グループ本社株式会社",
+    "url": "https://www.kokubu.co.jp/",
+    "thumbnailUrl": "https://data.81-web.com/wp-content/uploads/2026/04/260430-640x480.jpg",
+    "source": "81web",
+    "category": [
+      "コーポレートサイト",
+      "飲料",
+      "食品"
+    ],
+    "taste": [],
+    "date": "2026-04",
+    "starred": false,
+    "firstSeen": "2026-12-22T05:35:56.752Z"
+  },
+  {
+    "id": "8b8d3ae78733",
+    "title": "全国空き家対策コンソーシアム",
+    "url": "https://www.j-akiya.jp/",
+    "thumbnailUrl": "https://data.81-web.com/wp-content/uploads/2026/04/260428-1-640x480.jpg",
+    "source": "81web",
+    "category": [
+      "ブランド",
+      "サービスサイト",
+      "暮らし",
+      "建築",
+      "不動産"
+    ],
+    "taste": [],
+    "date": "2026-04",
+    "starred": false,
+    "firstSeen": "2026-12-22T05:35:56.752Z"
+  },
+  {
+    "id": "22dfcc06266d",
+    "title": "東京のWEB制作会社・デザイン制作会社｜ストリクス株式会社",
+    "url": "https://strix-inc.jp/",
+    "thumbnailUrl": "https://data.81-web.com/wp-content/uploads/2026/04/260424-1-640x480.jpg",
+    "source": "81web",
+    "category": [
+      "コーポレートサイト",
+      "企画",
+      "制作",
+      "開発"
+    ],
+    "taste": [],
+    "date": "2026-04",
+    "starred": false,
+    "firstSeen": "2026-12-22T05:35:56.752Z"
+  },
+  {
+    "id": "97c38b19a6a5",
+    "title": "建築・不動産領域におけるDXコンサルティング｜FREEDOM X株式会社",
+    "url": "https://freedom-x.co.jp/",
+    "thumbnailUrl": "https://data.81-web.com/wp-content/uploads/2026/04/260424-640x480.jpg",
+    "source": "81web",
+    "category": [
+      "コーポレートサイト",
+      "暮らし",
+      "建築",
+      "不動産"
+    ],
+    "taste": [],
+    "agency": "QUOITWORKS",
+    "date": "2026-04",
+    "starred": false,
+    "firstSeen": "2026-12-22T05:35:56.752Z"
+  },
+  {
+    "id": "d34fd1c8474d",
+    "title": "クラウドローン株式会社",
+    "url": "https://corp.crowdloan.jp/",
+    "thumbnailUrl": "https://data.81-web.com/wp-content/uploads/2026/04/260423-1-640x480.jpg",
+    "source": "81web",
+    "category": [
+      "コーポレートサイト",
+      "金融",
+      "証券",
+      "保険",
+      "法律"
+    ],
+    "taste": [],
+    "agency": "トルク",
+    "date": "2026-04",
+    "starred": false,
+    "firstSeen": "2026-12-22T05:35:56.752Z"
+  },
+  {
+    "id": "23723a6430b1",
+    "title": "YK PRODUCE Inc.",
+    "url": "https://ykproduce.co.jp/",
+    "thumbnailUrl": "https://data.81-web.com/wp-content/uploads/2026/04/260423-640x480.jpg",
+    "source": "81web",
+    "category": [
+      "コーポレートサイト",
+      "企画",
+      "制作",
+      "開発"
+    ],
+    "taste": [],
+    "date": "2026-04",
+    "starred": false,
+    "firstSeen": "2026-12-22T05:35:56.752Z"
+  },
+  {
+    "id": "d1f405fb90f6",
+    "title": "Favourite",
+    "url": "https://favourite.design/",
+    "thumbnailUrl": "https://data.81-web.com/wp-content/uploads/2026/04/260421-640x480.jpg",
+    "source": "81web",
+    "category": [
+      "ポートフォリオサイト",
+      "企画",
+      "制作",
+      "開発"
+    ],
+    "taste": [],
+    "date": "2026-04",
+    "starred": false,
+    "firstSeen": "2026-12-22T05:35:56.752Z"
+  },
+  {
+    "id": "82a9563c7614",
+    "title": "文喫 BUNKITSU | くつろげる、自由で楽しい本屋。",
+    "url": "https://bunkitsu.jp/",
+    "thumbnailUrl": "https://data.81-web.com/wp-content/uploads/2026/04/260420-640x480.jpg",
+    "source": "81web",
+    "category": [
+      "ブランド",
+      "サービスサイト",
+      "商業施設",
+      "店舗"
+    ],
+    "taste": [],
+    "date": "2026-04",
+    "starred": false,
+    "firstSeen": "2026-12-22T05:35:56.752Z"
+  },
+  {
+    "id": "f90e425dd9fc",
+    "title": "株式会社MUSCAT GROUP",
+    "url": "https://muscatgroup.co.jp/",
+    "thumbnailUrl": "https://data.81-web.com/wp-content/uploads/2026/04/260413-1-640x480.jpg",
+    "source": "81web",
+    "category": [
+      "コーポレートサイト",
+      "企画",
+      "制作",
+      "開発"
+    ],
+    "taste": [],
+    "agency": "PANORAMA",
+    "date": "2026-04",
+    "starred": false,
+    "firstSeen": "2026-12-22T05:35:56.752Z"
+  },
+  {
+    "id": "2ba2dae89fb5",
+    "title": "© SISAN",
+    "url": "https://sisan.co.jp/",
+    "thumbnailUrl": "https://data.81-web.com/wp-content/uploads/2026/04/260408-640x480.jpg",
+    "source": "81web",
+    "category": [
+      "コーポレートサイト",
+      "企画",
+      "制作",
+      "開発"
+    ],
+    "taste": [],
+    "date": "2026-04",
+    "starred": false,
+    "firstSeen": "2026-12-22T05:35:56.752Z"
+  },
+  {
+    "id": "50fd7ccc3c07",
+    "title": "【公式】ホテル鹿島ノ森｜軽井沢で自然と静寂を",
+    "url": "https://kajimanomori.co.jp/",
+    "thumbnailUrl": "https://data.81-web.com/wp-content/uploads/2026/04/260407-640x480.jpg",
+    "source": "81web",
+    "category": [
+      "ブランド",
+      "サービスサイト",
+      "旅行",
+      "宿泊施設",
+      "交通機関"
+    ],
+    "taste": [],
+    "date": "2026-04",
+    "starred": false,
+    "firstSeen": "2026-12-22T05:35:56.752Z"
+  },
+  {
+    "id": "40f15614b851",
+    "title": "オリックス・レンテック｜新卒・キャリア採用情報",
+    "url": "https://www.orixrentec.jp/company/recruit/index.html",
+    "thumbnailUrl": "https://data.81-web.com/wp-content/uploads/2026/04/260403-1-640x480.jpg",
+    "source": "81web",
+    "category": [
+      "採用サイト",
+      "企画",
+      "制作",
+      "開発"
+    ],
+    "taste": [],
+    "date": "2026-04",
+    "starred": false,
+    "firstSeen": "2026-12-22T05:35:56.752Z"
+  },
+  {
+    "id": "bc8a7c7fe00c",
+    "title": "Harry Design Studio",
+    "url": "https://noeinoi.com/",
+    "thumbnailUrl": "https://data.81-web.com/wp-content/uploads/2026/04/260401-640x480.jpg",
+    "source": "81web",
+    "category": [
+      "ポートフォリオサイト",
+      "アート",
+      "デザイン"
+    ],
+    "taste": [],
+    "date": "2026-04",
+    "starred": false,
+    "firstSeen": "2026-12-22T05:35:56.752Z"
+  },
+  {
+    "id": "a073c07c62e8",
+    "title": "株式会社アクトビ",
+    "url": "https://actbe.co.jp/",
+    "thumbnailUrl": "https://data.81-web.com/wp-content/uploads/2026/03/260401-2-640x480.jpg",
+    "source": "81web",
+    "category": [
+      "コーポレートサイト",
+      "企画",
+      "制作",
+      "開発"
+    ],
+    "taste": [],
+    "date": "2026-04",
+    "starred": false,
+    "firstSeen": "2026-12-22T05:35:56.752Z"
+  },
+  {
+    "id": "833ada6d7bfa",
+    "title": "学藝の森CoE | 子どもたちの声、すべての人の声を大切にする場所",
+    "url": "https://gakugeinomori-coe.com/",
+    "thumbnailUrl": "https://data.81-web.com/wp-content/uploads/2026/03/260330-640x480.jpg",
+    "source": "81web",
+    "category": [
+      "ブランド",
+      "サービスサイト",
+      "学校",
+      "教育機関"
+    ],
+    "taste": [],
+    "date": "2026-03",
+    "starred": false,
+    "firstSeen": "2026-12-22T05:35:56.752Z"
+  },
+  {
+    "id": "fc4d3a9527c2",
+    "title": "NPO法人Since 滋賀県近江八幡市のフリースクール",
+    "url": "https://since.or.jp/",
+    "thumbnailUrl": "https://data.81-web.com/wp-content/uploads/2026/03/260401-640x480.jpg",
+    "source": "81web",
+    "category": [
+      "ブランド",
+      "サービスサイト",
+      "地域",
+      "行政",
+      "福祉"
+    ],
+    "taste": [],
+    "date": "2026-03",
+    "starred": false,
+    "firstSeen": "2026-12-22T05:35:56.752Z"
+  },
+  {
+    "id": "c73abdc23b63",
+    "title": "富山BPOタウン RECRUIT BRAND SITE",
+    "url": "https://www.pi-recruit.jp/lp/toyama/",
+    "thumbnailUrl": "https://data.81-web.com/wp-content/uploads/2026/03/260327-1-640x480.jpg",
+    "source": "81web",
+    "category": [
+      "採用サイト",
+      "人材"
+    ],
+    "taste": [],
+    "date": "2026-03",
+    "starred": false,
+    "firstSeen": "2026-12-22T05:35:56.752Z"
+  },
+  {
+    "id": "47c8b00aa9ce",
+    "title": "Nakajin Offcial Site",
+    "url": "https://nakajin-official.com/",
+    "thumbnailUrl": "https://data.81-web.com/wp-content/uploads/2026/03/260326-1-640x480.jpg",
+    "source": "81web",
+    "category": [
+      "ブランド",
+      "サービスサイト",
+      "音楽"
+    ],
+    "taste": [],
+    "date": "2026-03",
+    "starred": false,
+    "firstSeen": "2026-12-22T05:35:56.752Z"
+  },
+  {
+    "id": "8bfb8deaf63d",
+    "title": "松川浦ガイドの会 | 若旦那が案内する松川浦の体験・観光ガイド",
+    "url": "https://matsukawaura-guide.com/",
+    "thumbnailUrl": "https://data.81-web.com/wp-content/uploads/2026/03/260326-640x480.jpg",
+    "source": "81web",
+    "category": [
+      "ブランド",
+      "サービスサイト",
+      "旅行",
+      "宿泊施設",
+      "交通機関"
+    ],
+    "taste": [],
+    "date": "2026-03",
+    "starred": false,
+    "firstSeen": "2026-12-22T05:35:56.752Z"
   },
   {
     "id": "8cf98dc89d02",
